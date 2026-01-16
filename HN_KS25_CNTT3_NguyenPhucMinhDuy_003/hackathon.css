@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-size:larger;
+    background-color: #bfc2d8;
+    background-color: #0A0E27;
+}
+
+.header {
+    text-align: center;
+    color:white;
+    background-color: #764BA2;
+    padding:77px;
+}
+
+.header h1{
+    margin-bottom: 28px;
+}
+
+.link {
+    text-align: center;
+    color:#78350F;
+    margin-top: 28px;
+}
+.discover {
+    border:1px solid #F093FB;
+    border-radius:17px;
+    display:inline-block;
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+    transition: 0.4s;
+    padding:12px;
+    boder-shadow:0 2px 8px rgba(0, 0, 0, 0.15);
+    background-color: #F093FB;
+}
+
+.discover:hover{
+    transform: translateY(-7px);
+    border-radius: 17px;
+    color:white;
+    background-color: #FF6B9D;
+}
+
+.icon {
+}
+.allstar {
+    
+}
+.star {
+    background-color: aqua;
+    margin:40px 200px 20px 200px;
+    border:3px solid #4A69BD;
+    background-color: #2A5298;
+    padding:40px;
+    border-radius: 12px;
+    transition:0.3s;
+}
+
+.star h2 {
+    color:#FFD93D;
+    margin-bottom: 30px;
+}
+
+.star p {
+    color:white;
+    margin-bottom: 15px;
+}
+
+.star:hover {
+    transform: translateX(-1px) translateY(-6px);
+     border:3px solid #E791F8;
+     border-radius: 12px;
+}
+
+.fact {
+    margin-top: 55px;
+    background-color: #4e6993;
+    border-radius: 12px;
+    border-left:3px solid #FFD93D;
+}
+
+.fact p{
+    padding:7px;     
+}
+
+.planetcomparison {
+    text-align: center;
+    color:#FFD93D;
+
+}
+.table {
+   text-align: center;
+   display:inline-block;
+   color:white;
+   padding:30px;
+   border:#1A3363;
+}
+
+.table th{
+    background-color: #764BA2;
+    padding:27px 40px;
+     border: 1px solid #010101;
+    
+}
+
+.table th:hover{
+    background-color: #44464a;
+
+    
+}
+.table td{
+    background-color: #1A3363;
+    padding:30px;
+    border: 1px solid #1d1d1e;
+}
+
+.mes{
+    text-align: center;
+    margin:60px;
+}
+
+.message {
+
+    text-align: center;
+    border:1px solid red;
+    border-radius: 12px;
+    color:white;
+    background-color: #F5576C;
+    padding:30px;
+}
+.register {
+    margin:40px 200px 20px 200px;
+    border:3px solid #4A69BD;
+    padding:40px;
+    border-radius: 12px;
+    border:1px solid black;
+    text-align: center;
+    background-color: #1E3C72;
+    border:#78350F;
+}
+
+.register h2{
+    color:#FFD93D;
+}
+
+.register label{
+    color:#FFD93D;
+}
+
+.register p{
+    margin:15px;
+    color:white;
+}
+
+
+.footer{
+    text-align: center;
+    color:white;
+    margin-top: 67px;
+    padding:25px 0;
+    border:1px solid #667EEA;
+}
+
+
